@@ -159,12 +159,28 @@ export function fileStates() {
 
 // ------------------------------------------------------------------ 開機
 /** 回傳 'none' | 'local' | 'prompt'（有設定資料夾，但需要使用者按一下重新授權） */
+// 瀏覽器的資料夾 API 偶爾會卡住不回應（例如 queryPermission），不能讓整個網站停在那裡。
+function withTimeout(promise, ms, what) {
+  let timer;
+  return Promise.race([
+    promise,
+    new Promise((_, reject) => { timer = setTimeout(() => reject(new Error(`${what} 超過 ${ms / 1000} 秒沒有回應`)), ms); }),
+  ]).finally(() => clearTimeout(timer));
+}
+
 export async function localBoot() {
   if (!local.supported) return 'none';
-  try { local.handle = (await kv('get', 'dir')) || null; } catch { local.handle = null; }
+  try { local.handle = (await withTimeout(kv('get', 'dir'), 3000, '讀取資料夾記錄')) || null; } catch (e) { console.warn(e); local.handle = null; }
   if (!local.handle) return 'none';
-  const perm = await local.handle.queryPermission({ mode: 'readwrite' });
-  if (perm === 'granted') { local.mode = 'local'; await loadSync(); return 'local'; }
+  let perm = 'prompt';
+  try { perm = await withTimeout(local.handle.queryPermission({ mode: 'readwrite' }), 3000, '查詢資料夾權限'); } catch (e) { console.warn(e); }
+  if (perm === 'granted') {
+    try {
+      await withTimeout(loadSync(), 5000, '讀取 _sync.json');
+      local.mode = 'local';
+      return 'local';
+    } catch (e) { console.warn(e); }
+  }
   return 'prompt';
 }
 
@@ -176,19 +192,29 @@ export function askReconnect() {
     <p>資料存在你電腦上的資料夾「<b>${esc(local.handle.name)}</b>」。瀏覽器需要你按一下才能讀寫它。</p>
     <p class="help">在 Chrome / Edge 的授權視窗選「每次造訪都允許」，之後就不用再按。</p>
     <div class="btn-row"><button class="pill-btn primary" id="lc-open">開啟本機資料夾</button>
-    <button class="pill-btn" id="lc-ro">這次只看 GitHub 版本（唯讀）</button></div></div>`;
+    <button class="pill-btn" id="lc-pick">重新選擇資料夾</button>
+    <button class="pill-btn" id="lc-ro">這次只看 GitHub 版本（唯讀）</button></div>
+    <p class="help">如果按「開啟本機資料夾」沒有反應，請按「重新選擇資料夾」，再選一次同一個資料夾。</p></div>`;
   return new Promise((resolve) => {
-    $('#lc-open').addEventListener('click', async () => {
+    const open = $('#lc-open');
+    open.addEventListener('click', async () => {
+      open.disabled = true;
       try {
-        if (await local.handle.requestPermission({ mode: 'readwrite' }) === 'granted') {
+        const perm = await withTimeout(local.handle.requestPermission({ mode: 'readwrite' }), 60000, '資料夾授權');
+        if (perm === 'granted') {
+          await withTimeout(loadSync(), 5000, '讀取 _sync.json');
           local.mode = 'local';
-          await loadSync();
           resolve('local');
           return;
         }
-      } catch (e) { console.warn(e); }
-      toast('沒有取得資料夾權限');
+        toast('沒有取得資料夾權限');
+      } catch (e) {
+        console.warn(e);
+        toast(`無法開啟資料夾（${e.message}），請按「重新選擇資料夾」`, 5000);
+      }
+      open.disabled = false;
     });
+    $('#lc-pick').addEventListener('click', () => connectFolder());
     $('#lc-ro').addEventListener('click', () => { local.mode = 'readonly'; resolve('readonly'); });
   });
 }

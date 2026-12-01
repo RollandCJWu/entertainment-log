@@ -595,6 +595,7 @@ function bindChrome() {
 (async function boot() {
   await setupLock();
   $('#app').hidden = false;
+  $('#main').innerHTML = '<p class="empty">載入中…</p>';
   let mode = await localBoot().catch((e) => { console.warn(e); return 'none'; });
   if (mode === 'prompt') mode = await askReconnect();
   $('#main').innerHTML = '<p class="empty">載入中…</p>';
