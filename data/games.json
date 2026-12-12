@@ -32,6 +32,16 @@
              "mark": "video"
             }
            ]
+          },
+          {
+           "id": "emx49km1o9gs",
+           "segments": [
+            {
+             "text": "OST",
+             "url": "https://www.youtube.com/playlist?list=OLAK5uy_kdNmjTvArUPUkdyFTuCQb0-TGjW3Y4etQ",
+             "mark": "music"
+            }
+           ]
           }
          ]
         },
@@ -387,6 +397,16 @@
             },
             {
              "text": ")"
+            }
+           ]
+          },
+          {
+           "id": "emxjz6epvss4",
+           "segments": [
+            {
+             "text": "OST",
+             "url": "https://www.youtube.com/watch?v=2WvoFOwv7z4",
+             "mark": "music"
             }
            ]
           }
@@ -2272,7 +2292,7 @@
            "segments": [
             {
              "text": "OST",
-             "url": "https://www.youtube.com/watch?v=Pvc4boWkUWA",
+             "url": "https://www.youtube.com/watch?v=Ff44kCUAQgc",
              "mark": "music"
             },
             {
@@ -3502,7 +3522,7 @@
                "segments": [
                 {
                  "text": "OST",
-                 "url": "https://www.youtube.com/watch?v=cdT4deqFExk",
+                 "url": "https://downloads.khinsider.com/game-soundtracks/album/new-super-mario-brothers",
                  "mark": "music"
                 }
                ]
@@ -3530,7 +3550,7 @@
                "segments": [
                 {
                  "text": "OST",
-                 "url": "https://www.youtube.com/watch?v=4lqV66o4Hkk",
+                 "url": "https://downloads.khinsider.com/game-soundtracks/album/new-super-mario-bros.-wii",
                  "mark": "music"
                 }
                ]
@@ -3566,7 +3586,7 @@
              "segments": [
               {
                "text": "OST",
-               "url": "https://www.youtube.com/playlist?list=PLNvQcJ1tQe2RIkds3WWsOQ7LyKzMlewba",
+               "url": "https://downloads.khinsider.com/game-soundtracks/album/super-mario-rpg-original-soundtrack",
                "mark": "music"
               },
               {
@@ -3986,7 +4006,7 @@
              "segments": [
               {
                "text": "OST",
-               "url": "https://www.youtube.com/playlist?list=PLESFnlO3kNnq-NkZsVdi-6WFeYSiNPiUr",
+               "url": "https://downloads.khinsider.com/game-soundtracks/album/metroid-samus-returns-original-soundtrack",
                "mark": "music"
               }
              ]
@@ -4778,6 +4798,17 @@
             {
              "text": "3DS版 全流程",
              "url": "https://www.bilibili.com/video/BV1KT4y1p7NP/?spm_id_from=333.337.search-card.all.click",
+             "mark": "video",
+             "playlist": true
+            }
+           ]
+          },
+          {
+           "id": "emx5l40904wo",
+           "segments": [
+            {
+             "text": "創世小玩家1 全流程",
+             "url": "https://www.bilibili.com/zh-Hant/video/BV1Zh411a7Wf/",
              "mark": "video",
              "playlist": true
             }
@@ -6618,6 +6649,18 @@
           }
          ]
         }
+       ],
+       "entries": [
+        {
+         "id": "emx4535sed4g",
+         "segments": [
+          {
+           "text": "系列介紹指南",
+           "url": "https://www.bilibili.com/zh-Hans/video/BV1xw411D7tK/",
+           "mark": "video"
+          }
+         ]
+        }
        ]
       },
       {
@@ -7375,6 +7418,19 @@
              "text": ")"
             }
            ]
+          }
+         ]
+        }
+       ],
+       "entries": [
+        {
+         "id": "emxcpwlg0wfi",
+         "segments": [
+          {
+           "text": "全系列劇情解說",
+           "url": "https://www.bilibili.com/zh-Hant/video/BV1Vg9vYaEJx/?spm_id_from=333.1387.collection.video_card.click&vd_source=ce6cd2a3b9533d4cec0ed9645d03879f",
+           "mark": "video",
+           "playlist": true
           }
          ]
         }
