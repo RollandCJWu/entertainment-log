@@ -1,51 +1,7 @@
 {
- "checked_at": "2026-12-01T21:02:46Z",
- "checked": 1065,
+ "checked_at": "2027-01-01T11:02:48Z",
+ "checked": 1071,
  "broken": [
-  {
-   "url": "https://www.youtube.com/watch?v=Pvc4boWkUWA",
-   "status": 404,
-   "where": [
-    {
-     "node": "n1a1a62e0ffaxax",
-     "title": "Okamiden",
-     "text": "OST"
-    }
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=cdT4deqFExk",
-   "status": 404,
-   "where": [
-    {
-     "node": "n1a1a62e10eaief",
-     "title": "New Super Mario Bros.",
-     "text": "OST"
-    }
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=4lqV66o4Hkk",
-   "status": 404,
-   "where": [
-    {
-     "node": "n1a1a62e10f0a1c",
-     "title": "New Super Mario Bros. Wii",
-     "text": "OST"
-    }
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/playlist?list=PLNvQcJ1tQe2RIkds3WWsOQ7LyKzMlewba",
-   "status": 404,
-   "where": [
-    {
-     "node": "n1a1a62e10f7rua",
-     "title": "Super Mario RPG",
-     "text": "OST"
-    }
-   ]
-  },
   {
    "url": "https://www.youtube.com/playlist?list=PLESFnlO3kNnq-NkZsVdi-6WFeYSiNPiUr",
    "status": 404,
@@ -54,11 +10,6 @@
      "node": "n0114",
      "title": "Main Series 2D",
      "text": "Metroid II OST"
-    },
-    {
-     "node": "n1a1a62e113b3i3",
-     "title": "Metroid: Samus Returns",
-     "text": "OST"
     }
    ]
   },
@@ -560,17 +511,6 @@
    ]
   },
   {
-   "url": "https://www.bilibili.com/video/BV11t4y1J7YC/?spm_id_from=333.788.videopod.sections",
-   "status": 412,
-   "where": [
-    {
-     "node": "n1a1a62e0f8f52y",
-     "title": "靈魂駭客",
-     "text": "系列解說"
-    }
-   ]
-  },
-  {
    "url": "https://www.bilibili.com/video/BV1cg411D7YQ?spm_id_from=333.788.player.switch",
    "status": 412,
    "where": [
@@ -901,17 +841,6 @@
    ]
   },
   {
-   "url": "https://www.bilibili.com/video/BV1j4411Z7f8/?spm_id_from=333.337.search-card.all.click",
-   "status": 412,
-   "where": [
-    {
-     "node": "n1a1a62e0ffaxax",
-     "title": "Okamiden",
-     "text": "全流程"
-    }
-   ]
-  },
-  {
    "url": "https://vgmdb.net/album/20915",
    "status": 403,
    "where": [
@@ -1077,6 +1006,39 @@
    ]
   },
   {
+   "url": "https://downloads.khinsider.com/game-soundtracks/album/new-super-mario-brothers",
+   "status": 403,
+   "where": [
+    {
+     "node": "n1a1a62e10eaief",
+     "title": "New Super Mario Bros.",
+     "text": "OST"
+    }
+   ]
+  },
+  {
+   "url": "https://downloads.khinsider.com/game-soundtracks/album/new-super-mario-bros.-wii",
+   "status": 403,
+   "where": [
+    {
+     "node": "n1a1a62e10f0a1c",
+     "title": "New Super Mario Bros. Wii",
+     "text": "OST"
+    }
+   ]
+  },
+  {
+   "url": "https://downloads.khinsider.com/game-soundtracks/album/super-mario-rpg-original-soundtrack",
+   "status": 403,
+   "where": [
+    {
+     "node": "n1a1a62e10f7rua",
+     "title": "Super Mario RPG",
+     "text": "OST"
+    }
+   ]
+  },
+  {
    "url": "https://vgmdb.net/album/536",
    "status": 403,
    "where": [
@@ -1121,6 +1083,17 @@
     {
      "node": "n1a1a62e1137dqc",
      "title": "Metroid: Zero Mission",
+     "text": "OST"
+    }
+   ]
+  },
+  {
+   "url": "https://downloads.khinsider.com/game-soundtracks/album/metroid-samus-returns-original-soundtrack",
+   "status": 403,
+   "where": [
+    {
+     "node": "n1a1a62e113b3i3",
+     "title": "Metroid: Samus Returns",
      "text": "OST"
     }
    ]
@@ -1232,17 +1205,6 @@
      "node": "n1a1a62e11861wl",
      "title": "Xenoblade Chronicles: Definitive Edition",
      "text": "VGMdb"
-    }
-   ]
-  },
-  {
-   "url": "https://www.bilibili.com/video/BV18m4y1t7cf/?spm_id_from=333.337.search-card.all.click",
-   "status": 412,
-   "where": [
-    {
-     "node": "n0117",
-     "title": "Zelda",
-     "text": "系列世界觀解說"
     }
    ]
   },
@@ -2006,17 +1968,6 @@
    ]
   },
   {
-   "url": "https://space.bilibili.com/508103429/",
-   "status": 412,
-   "where": [
-    {
-     "node": "n0165",
-     "title": "崩壞星穹鐵道",
-     "text": "帕姆的收藏夹"
-    }
-   ]
-  },
-  {
    "url": "https://space.bilibili.com/3546578054810019?spm_id_from=333.337.0.0",
    "status": 412,
    "where": [
@@ -2057,17 +2008,6 @@
      "node": "n0167",
      "title": "明日方舟",
      "text": "劇情解說"
-    }
-   ]
-  },
-  {
-   "url": "https://www.bilibili.com/video/BV1a7V5z5Eci/?spm_id_from=333.337.search-card.all.click",
-   "status": 412,
-   "where": [
-    {
-     "node": "n0167",
-     "title": "明日方舟",
-     "text": "第0~9章"
     }
    ]
   },
@@ -2270,17 +2210,6 @@
    ]
   },
   {
-   "url": "https://www.bilibili.com/video/BV1P7411q7v1/?spm_id_from=333.788.videopod.sections",
-   "status": 412,
-   "where": [
-    {
-     "node": "n0167",
-     "title": "明日方舟",
-     "text": "上"
-    }
-   ]
-  },
-  {
    "url": "https://www.bilibili.com/video/BV1U7411s79T/?spm_id_from=333.788.videopod.sections",
    "status": 412,
    "where": [
@@ -2464,17 +2393,6 @@
      "node": "n1a1a63034cdpu8",
      "title": "Omori",
      "text": "Wiki"
-    }
-   ]
-  },
-  {
-   "url": "https://www.bilibili.com/video/BV1shoCBgEUi/?spm_id_from=333.337.search-card.all.click",
-   "status": 412,
-   "where": [
-    {
-     "node": "n1a1a630355ekqd",
-     "title": "Civilization",
-     "text": "遊戲解說"
     }
    ]
   },
@@ -3073,28 +2991,6 @@
    ]
   },
   {
-   "url": "https://anime1.me/category/2016%E5%B9%B4%E5%86%AC%E5%AD%A3/%E7%82%BA%E7%BE%8E%E5%A5%BD%E7%9A%84%E4%B8%96%E7%95%8C%E7%8D%BB%E4%B8%8A%E7%A5%9D%E7%A6%8F%EF%BC%81",
-   "status": 523,
-   "where": [
-    {
-     "node": "n0239",
-     "title": "為美好的世界獻上祝福！",
-     "text": "第一季"
-    }
-   ]
-  },
-  {
-   "url": "https://anime1.me/category/2017%E5%B9%B4%E5%86%AC%E5%AD%A3/%E7%82%BA%E7%BE%8E%E5%A5%BD%E7%9A%84%E4%B8%96%E7%95%8C%E7%8D%BB%E4%B8%8A%E7%A5%9D%E7%A6%8F%EF%BC%81-%E7%AC%AC%E4%BA%8C%E5%AD%A3",
-   "status": 523,
-   "where": [
-    {
-     "node": "n0239",
-     "title": "為美好的世界獻上祝福！",
-     "text": "第二季"
-    }
-   ]
-  },
-  {
    "url": "https://www.bilibili.com/video/BV1HW411P7AZ/?spm_id_from=333.337.search-card.all.click",
    "status": 412,
    "where": [
@@ -3201,17 +3097,6 @@
      "node": "n0239",
      "title": "為美好的世界獻上祝福！",
      "text": "Wiki"
-    }
-   ]
-  },
-  {
-   "url": "https://www.bilibili.com/video/BV1mW411N732/?spm_id_from=333.999.0.0",
-   "status": 412,
-   "where": [
-    {
-     "node": "n0239",
-     "title": "為美好的世界獻上祝福！",
-     "text": "ED Album"
     }
    ]
   },
@@ -3348,17 +3233,6 @@
    ]
   },
   {
-   "url": "https://anime1.me/category/2013%E5%B9%B4%E6%98%A5%E5%AD%A3/%E7%B4%84%E6%9C%83%E5%A4%A7%E4%BD%9C%E6%88%B0",
-   "status": 522,
-   "where": [
-    {
-     "node": "n0240",
-     "title": "約會大作戰",
-     "text": "第一季"
-    }
-   ]
-  },
-  {
    "url": "https://date-a-live.fandom.com/wiki/Season_1",
    "status": 403,
    "where": [
@@ -3366,17 +3240,6 @@
      "node": "n0240",
      "title": "約會大作戰",
      "text": "Wiki"
-    }
-   ]
-  },
-  {
-   "url": "https://anime1.me/category/2014%E5%B9%B4%E6%98%A5%E5%AD%A3/%E7%B4%84%E6%9C%83%E5%A4%A7%E4%BD%9C%E6%88%B0-ii-%E7%AC%AC%E4%BA%8C%E5%AD%A3",
-   "status": 523,
-   "where": [
-    {
-     "node": "n0240",
-     "title": "約會大作戰",
-     "text": "第二季"
     }
    ]
   },
@@ -3414,17 +3277,6 @@
    ]
   },
   {
-   "url": "https://anime1.me/category/2022%E5%B9%B4%E6%98%A5%E5%AD%A3/%E7%B4%84%E6%9C%83%E5%A4%A7%E4%BD%9C%E6%88%B0-%E7%AC%AC%E5%9B%9B%E5%AD%A3",
-   "status": 522,
-   "where": [
-    {
-     "node": "n0240",
-     "title": "約會大作戰",
-     "text": "第四季"
-    }
-   ]
-  },
-  {
    "url": "https://date-a-live.fandom.com/wiki/Season_4",
    "status": 403,
    "where": [
@@ -3458,17 +3310,6 @@
    ]
   },
   {
-   "url": "https://anime1.me/category/2015%E5%B9%B4%E5%A4%8F%E5%AD%A3/%E7%B4%84%E6%9C%83%E5%A4%A7%E4%BD%9C%E6%88%B0-%E5%8A%87%E5%A0%B4%E7%89%88-%E5%AF%A9%E5%88%A4%E8%90%AC%E7%94%B1%E9%87%8C",
-   "status": 522,
-   "where": [
-    {
-     "node": "n0240",
-     "title": "約會大作戰",
-     "text": "萬由里審判"
-    }
-   ]
-  },
-  {
    "url": "https://date-a-live.fandom.com/wiki/Date_A_Live_Movie:_Mayuri_Judgement",
    "status": 403,
    "where": [
@@ -3498,17 +3339,6 @@
      "node": "n0240",
      "title": "約會大作戰",
      "text": "Wiki"
-    }
-   ]
-  },
-  {
-   "url": "https://www.bilibili.com/video/BV15s411f7hP/?spm_id_from=333.999.0.0",
-   "status": 412,
-   "where": [
-    {
-     "node": "n0240",
-     "title": "約會大作戰",
-     "text": "Second Half"
     }
    ]
   },
@@ -3755,17 +3585,6 @@
    ]
   },
   {
-   "url": "https://anime1.me/category/2014%E5%B9%B4%E6%98%A5%E5%AD%A3/no-game-no-life",
-   "status": 523,
-   "where": [
-    {
-     "node": "n0242",
-     "title": "NO GAME NO LIFE 遊戲人生",
-     "text": "SP1~6"
-    }
-   ]
-  },
-  {
    "url": "https://no-game-no-life.fandom.com/wiki/No_Game_No_Life_Original_Soundtrack",
    "status": 403,
    "where": [
@@ -3795,17 +3614,6 @@
      "node": "n0242",
      "title": "NO GAME NO LIFE 遊戲人生",
      "text": "Wiki"
-    }
-   ]
-  },
-  {
-   "url": "https://anime1.me/category/2017%E5%B9%B4%E5%A4%8F%E5%AD%A3/%E9%81%8A%E6%88%B2%E4%BA%BA%E7%94%9Fzero",
-   "status": 522,
-   "where": [
-    {
-     "node": "n0242",
-     "title": "NO GAME NO LIFE 遊戲人生",
-     "text": "遊戲人生 Zero"
     }
    ]
   },
@@ -4019,17 +3827,6 @@
    ]
   },
   {
-   "url": "https://anime1.me/category/2017%E5%B9%B4%E6%98%A5%E5%AD%A3/%E9%AD%94%E6%B3%95%E9%AB%98%E6%A0%A1%E7%9A%84%E5%8A%A3%E7%AD%89%E7%94%9F%E5%8A%87%E5%A0%B4%E7%89%88-%E5%91%BC%E5%96%9A%E7%B9%81%E6%98%9F%E7%9A%84%E5%B0%91%E5%A5%B3",
-   "status": 522,
-   "where": [
-    {
-     "node": "n0249",
-     "title": "魔法科高中的劣等生",
-     "text": "呼喚繁星的少女"
-    }
-   ]
-  },
-  {
    "url": "https://ani.gamer.com.tw/animeVideo.php?sn=23362",
    "status": 403,
    "where": [
@@ -4213,6 +4010,17 @@
      "node": "n0251",
      "title": "進擊的巨人",
      "text": "Wiki"
+    }
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=7f_HNM-YZic",
+   "status": 403,
+   "where": [
+    {
+     "node": "n0251",
+     "title": "進擊的巨人",
+     "text": "OVA 1~8"
     }
    ]
   },
@@ -4972,17 +4780,6 @@
      "node": "n0261",
      "title": "Princess Principal",
      "text": "Princess Principal"
-    }
-   ]
-  },
-  {
-   "url": "https://anime1.me/category/2017%E5%B9%B4%E5%A4%8F%E5%AD%A3/princess-principal",
-   "status": 523,
-   "where": [
-    {
-     "node": "n0261",
-     "title": "Princess Principal",
-     "text": "第一季"
     }
    ]
   },
